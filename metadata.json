@@ -1,0 +1,6 @@
+{
+  "name": "LKPD Generator AI",
+  "description": "Platform pembuatan Lembar Kerja Peserta Didik (LKPD) otomatis berbasis AI untuk guru di Indonesia, mendukung Kurikulum Merdeka dengan fitur ekspor PDF dan DOCX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
